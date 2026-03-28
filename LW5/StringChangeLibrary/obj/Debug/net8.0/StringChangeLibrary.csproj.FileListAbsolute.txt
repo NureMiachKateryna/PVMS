@@ -1,0 +1,11 @@
+C:\ХНУРЕ\4 курс\ПВИТ\LW1\StringChangeLibrary\bin\Debug\net8.0\StringChangeLibrary.deps.json
+C:\ХНУРЕ\4 курс\ПВИТ\LW1\StringChangeLibrary\bin\Debug\net8.0\StringChangeLibrary.dll
+C:\ХНУРЕ\4 курс\ПВИТ\LW1\StringChangeLibrary\bin\Debug\net8.0\StringChangeLibrary.pdb
+C:\ХНУРЕ\4 курс\ПВИТ\LW1\StringChangeLibrary\obj\Debug\net8.0\StringChangeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\ХНУРЕ\4 курс\ПВИТ\LW1\StringChangeLibrary\obj\Debug\net8.0\StringChangeLibrary.AssemblyInfoInputs.cache
+C:\ХНУРЕ\4 курс\ПВИТ\LW1\StringChangeLibrary\obj\Debug\net8.0\StringChangeLibrary.AssemblyInfo.cs
+C:\ХНУРЕ\4 курс\ПВИТ\LW1\StringChangeLibrary\obj\Debug\net8.0\StringChangeLibrary.csproj.CoreCompileInputs.cache
+C:\ХНУРЕ\4 курс\ПВИТ\LW1\StringChangeLibrary\obj\Debug\net8.0\StringChangeLibrary.dll
+C:\ХНУРЕ\4 курс\ПВИТ\LW1\StringChangeLibrary\obj\Debug\net8.0\refint\StringChangeLibrary.dll
+C:\ХНУРЕ\4 курс\ПВИТ\LW1\StringChangeLibrary\obj\Debug\net8.0\StringChangeLibrary.pdb
+C:\ХНУРЕ\4 курс\ПВИТ\LW1\StringChangeLibrary\obj\Debug\net8.0\ref\StringChangeLibrary.dll
