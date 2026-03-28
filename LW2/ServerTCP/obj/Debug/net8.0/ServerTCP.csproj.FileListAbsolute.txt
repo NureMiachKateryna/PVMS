@@ -1,0 +1,14 @@
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\bin\Debug\net8.0\ServerTCP.exe
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\bin\Debug\net8.0\ServerTCP.deps.json
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\bin\Debug\net8.0\ServerTCP.runtimeconfig.json
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\bin\Debug\net8.0\ServerTCP.dll
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\bin\Debug\net8.0\ServerTCP.pdb
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\obj\Debug\net8.0\ServerTCP.GeneratedMSBuildEditorConfig.editorconfig
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\obj\Debug\net8.0\ServerTCP.AssemblyInfoInputs.cache
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\obj\Debug\net8.0\ServerTCP.AssemblyInfo.cs
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\obj\Debug\net8.0\ServerTCP.csproj.CoreCompileInputs.cache
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\obj\Debug\net8.0\ServerTCP.dll
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\obj\Debug\net8.0\refint\ServerTCP.dll
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\obj\Debug\net8.0\ServerTCP.pdb
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\obj\Debug\net8.0\ServerTCP.genruntimeconfig.cache
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerTCP\obj\Debug\net8.0\ref\ServerTCP.dll

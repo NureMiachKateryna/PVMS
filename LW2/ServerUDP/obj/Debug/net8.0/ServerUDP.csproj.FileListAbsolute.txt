@@ -1,0 +1,14 @@
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\bin\Debug\net8.0\ServerUDP.exe
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\bin\Debug\net8.0\ServerUDP.deps.json
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\bin\Debug\net8.0\ServerUDP.runtimeconfig.json
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\bin\Debug\net8.0\ServerUDP.dll
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\bin\Debug\net8.0\ServerUDP.pdb
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\obj\Debug\net8.0\ServerUDP.GeneratedMSBuildEditorConfig.editorconfig
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\obj\Debug\net8.0\ServerUDP.AssemblyInfoInputs.cache
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\obj\Debug\net8.0\ServerUDP.AssemblyInfo.cs
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\obj\Debug\net8.0\ServerUDP.csproj.CoreCompileInputs.cache
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\obj\Debug\net8.0\ServerUDP.dll
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\obj\Debug\net8.0\refint\ServerUDP.dll
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\obj\Debug\net8.0\ServerUDP.pdb
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\obj\Debug\net8.0\ServerUDP.genruntimeconfig.cache
+C:\ХНУРЕ\4 курс\ПВИТ\LW2\ServerUDP\obj\Debug\net8.0\ref\ServerUDP.dll

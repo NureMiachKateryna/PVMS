@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "ServerSide.Controllers.StringController",
+    "Method": "GetSorted",
+    "RelativePath": "String",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

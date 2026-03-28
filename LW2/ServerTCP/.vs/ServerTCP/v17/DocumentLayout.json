@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u0425\u041D\u0423\u0420\u0415\\4 \u043A\u0443\u0440\u0441\\\u041F\u0412\u0418\u0422\\LW2\\ServerTCP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7973B194-E1DD-4A88-954A-3B68A32E5C14}|..\\ServerUDP\\ServerUDP.csproj|c:\\\u0445\u043D\u0443\u0440\u0435\\4 \u043A\u0443\u0440\u0441\\\u043F\u0432\u0438\u0442\\lw2\\serverudp\\serverudp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1829E5-A730-4C61-B704-38767CD0719E}|..\\ClientUDP\\ClientUDP.csproj|c:\\\u0445\u043D\u0443\u0440\u0435\\4 \u043A\u0443\u0440\u0441\\\u043F\u0432\u0438\u0442\\lw2\\clientudp\\clientudp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED555320-2892-42CE-80D3-0022975A2FB6}|..\\ClientTCP\\ClientTCP.csproj|c:\\\u0445\u043D\u0443\u0440\u0435\\4 \u043A\u0443\u0440\u0441\\\u043F\u0432\u0438\u0442\\lw2\\clienttcp\\clienttcp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B59C9DB9-F974-4DBE-9705-A0BBD493CABE}|ServerTCP.csproj|c:\\\u0445\u043D\u0443\u0440\u0435\\4 \u043A\u0443\u0440\u0441\\\u043F\u0432\u0438\u0442\\lw2\\servertcp\\servertcp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B59C9DB9-F974-4DBE-9705-A0BBD493CABE}|ServerTCP.csproj|solutionrelative:servertcp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientUDP.cs",
+              "DocumentMoniker": "C:\\\u0425\u041D\u0423\u0420\u0415\\4 \u043A\u0443\u0440\u0441\\\u041F\u0412\u0418\u0422\\LW2\\ClientUDP\\ClientUDP.cs",
+              "RelativeDocumentMoniker": "..\\ClientUDP\\ClientUDP.cs",
+              "ToolTip": "C:\\\u0425\u041D\u0423\u0420\u0415\\4 \u043A\u0443\u0440\u0441\\\u041F\u0412\u0418\u0422\\LW2\\ClientUDP\\ClientUDP.cs",
+              "RelativeToolTip": "..\\ClientUDP\\ClientUDP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T22:17:40.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServerUDP.cs",
+              "DocumentMoniker": "C:\\\u0425\u041D\u0423\u0420\u0415\\4 \u043A\u0443\u0440\u0441\\\u041F\u0412\u0418\u0422\\LW2\\ServerUDP\\ServerUDP.cs",
+              "RelativeDocumentMoniker": "..\\ServerUDP\\ServerUDP.cs",
+              "ToolTip": "C:\\\u0425\u041D\u0423\u0420\u0415\\4 \u043A\u0443\u0440\u0441\\\u041F\u0412\u0418\u0422\\LW2\\ServerUDP\\ServerUDP.cs",
+              "RelativeToolTip": "..\\ServerUDP\\ServerUDP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T22:16:32.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientTCP.cs",
+              "DocumentMoniker": "C:\\\u0425\u041D\u0423\u0420\u0415\\4 \u043A\u0443\u0440\u0441\\\u041F\u0412\u0418\u0422\\LW2\\ClientTCP\\ClientTCP.cs",
+              "RelativeDocumentMoniker": "..\\ClientTCP\\ClientTCP.cs",
+              "ToolTip": "C:\\\u0425\u041D\u0423\u0420\u0415\\4 \u043A\u0443\u0440\u0441\\\u041F\u0412\u0418\u0422\\LW2\\ClientTCP\\ClientTCP.cs",
+              "RelativeToolTip": "..\\ClientTCP\\ClientTCP.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T22:03:37.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServerTCP.cs",
+              "DocumentMoniker": "C:\\\u0425\u041D\u0423\u0420\u0415\\4 \u043A\u0443\u0440\u0441\\\u041F\u0412\u0418\u0422\\LW2\\ServerTCP\\ServerTCP.cs",
+              "RelativeDocumentMoniker": "ServerTCP.cs",
+              "ToolTip": "C:\\\u0425\u041D\u0423\u0420\u0415\\4 \u043A\u0443\u0440\u0441\\\u041F\u0412\u0418\u0422\\LW2\\ServerTCP\\ServerTCP.cs",
+              "RelativeToolTip": "ServerTCP.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T22:01:44.859Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

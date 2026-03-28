@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h2 class="display-4">Сортування слів за алфавітом</h2>
+    <hr />
+
+    <form method="post" asp-action="ChangeString">
+        <div class="form-group">
+            <label>Введіть слова через пробіл:</label>
+            <input type="text" name="input" class="form-control" required />
+        </div>
+        <br />
+        <button type="submit" class="btn btn-primary">Відсортувати на сервері</button>
+    </form>
+
+    @if (ViewBag.Result != null)
+    {
+        <div class="mt-4 alert alert-info">
+            <h3>Результат від сервера:</h3>
+            <p style="font-size: 1.5rem;">@ViewBag.Result</p>
+        </div>
+    }
+</div>
